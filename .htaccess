@@ -1,0 +1,4 @@
+Options -Indexes
+
+# Custom 404 error page (optional)
+# ErrorDocument 404 /employee-management-system/index.php

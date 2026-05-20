@@ -1,0 +1,44 @@
+employee-management-system/
+│
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   │
+│   ├── js/
+│   │   └── script.js
+│   │
+│   └── images/
+│
+├── config/
+│   └── db.php
+│
+├── auth/
+│   ├── register.php
+│   ├── login.php
+│   ├── logout.php
+│   └── auth_check.php
+│
+├── employee/
+│   ├── add.php
+│   ├── edit.php
+│   ├── delete.php
+│   ├── view.php
+│   ├── details.php
+│   └── search.php
+│
+├── uploads/
+│
+├── includes/
+│   ├── header.php
+│   ├── navbar.php
+│   ├── footer.php
+│   └── sidebar.php
+│
+├── functions/
+│   └── helper.php
+│
+├── dashboard/
+│   └── dashboard.php
+│
+├── index.php
+└── .htaccess
